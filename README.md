@@ -1,3 +1,5 @@
+
+
 # Link to server
 [MyThorch backend](https://github.com/chulanpro5/MyThourch_backend)
 
@@ -101,7 +103,7 @@ Quick start options:
 ## Terminal Commands
 
 1. Download and Install NodeJs LTS version from [NodeJs Official Page](https://nodejs.org/en/download/).
-2. Navigate to the root / directory and run yarn install/npm install to install our local dependencies.
+2. Navigate to the root / directory and run yarn install/npm install to install our local dependencies, then run `npm start` to start the app locally.
 
 ## Documentation
 
